@@ -30,7 +30,7 @@ public class twosum_test_3 {
 				j--;
 			}
 			}
-			System.out.println("Target Found At - " + i +" & "+ j + " Index no.");
+			System.out.println("Target Found At - " + i +" & "+ j + " Index  no.");
 		}
 		
 		
